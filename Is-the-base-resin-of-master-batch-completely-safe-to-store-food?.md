@@ -1,0 +1,12 @@
+Ever since production technology of [master batch](https://europlas.com.vn/filler-masterbatch/) has invented, many people has wondered if it was safe for everyone to store food by master batch. Because currently there are many types of plastic boxes on the market with many different designs but contain it contain negative toxic that affect human health. So is base resin a solution to prevent food from bad influences? This paper will discuss what standard that this material has to meet wen product food packaging.
+## **Inorganic or organic master batch? Which one is better for making food packaging.**
+The answer is you should use [master batch](https://europlas.com.vn/filler-masterbatch/) plastic food with inorganic base resin because this has less toxic component than organic one. In order to distinguish which type is inorganic and which is organic, you only need to look at the product in the sunshine, if it does not reflect the sunlight  inside the plastic, that one will be inorganic plastic resin, but if you see the sun shining,  it is definitely a organic plastic resin.
+
+![master batch](https://www.upsieutoc.com/images/2019/08/01/master-batch-234.jpg)
+### **What criterias to choose quality master batch to produce food packaging?**
+It is notable that, choosing master batch made from base resin create good hardness for plastic products and have higher safety than other lines due to a pure color shade. If we use colorful plastic, our products are easily deformed, chemically contaminated and easy to change into another color when put it in high temperatures. When the plastic is deformed, the chemicals in the plastic will become toxic to everyone and it can cause significant effects to human health, especially creating dangerous diseases like cancer.
+
+In addition, it is recommended to choose [master batch](https://europlas.com.vn/filler-masterbatch/) from popular factory with clear origin. Avoid using materials are manufactured manually and has no inspection. It can cause huge harm to consumers' health materials since it mainly made from recycled plastic with many toxic additives and colorants and has poor hygiene products, and,....
+
+For your safety, you should choose to purchase food plastic containers with a sub-component of master batch and has good reputable, made from popular brand on the market as well as certified by the inspection apartments. Besides, it is recommended to choose products with high transparency and gloss, the surface is not rough or scratched ...
+
